@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Pitágoras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
+    <h1>Calculadora para Pitágoras</h1>   
+
+    <select id="operacao" onchange="atualizarInterface()">
+    <option value="hipotenusa">Hipotenusa</option>
+    <option value="cateto">Cateto</option>
+    </select>
+    <br><br>
+
+    <label id="label-numero1" for="numero1">Cateto 1:</label>
+    <input type="text" inputmode="numeric" id="numero1" placeholder="Largura do cateto 1">
+    <br><br>
+
+    <label id="label-numero2" for="numero2">Cateto 2:</label>
+    <input type="text" inputmode="numeric" id="numero2" placeholder="Largura do cateto 2">
+    <br><br>
+
+    <button onclick="calcular()">Calcular</button>
+    <button class="btn-limpar" onclick="limpar()">Limpar 🔄</button>
+    
+    <div class="container-resultado">
+    <h2 id="resultado"></h2>
+    </div>    
+       
+    <script src="script.js"></script>
+</body>
+</html>
