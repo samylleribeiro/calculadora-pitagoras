@@ -58,6 +58,7 @@ function calcular() {
         
         // A caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         // Foca o cursor no primeiro campo para facilitar a correção
         document.getElementById('numero1').focus(); 
         return;
@@ -79,6 +80,7 @@ function calcular() {
         } 
         
         document.querySelector('.container-resultado').style.display = 'block';
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         document.getElementById('numero1').focus(); 
         return;
     }
@@ -95,6 +97,7 @@ function calcular() {
         } 
         
         document.querySelector('.container-resultado').style.display = 'block';
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         document.getElementById('numero1').focus(); 
         return;
     }
@@ -129,6 +132,7 @@ function calcular() {
                     resultado.style.color = "#c62828"; 
                 }
                 document.querySelector('.container-resultado').style.display = 'block';
+                document.querySelector('.btn-limpar').style.display = 'inline-block';
                 document.getElementById('numero1').focus(); 
                 return;
             } 
@@ -147,6 +151,7 @@ function calcular() {
     // Salva o histórico da última operação bem-sucedida
     localStorage.setItem("ultimaOperacaoPitagoras", resultado.innerHTML);
     document.querySelector('.container-resultado').style.display = 'block';
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 
 // 4. FUNÇÃO PARA LIMPAR
@@ -160,6 +165,7 @@ function limpar() {
     localStorage.removeItem("ultimaOperacaoPitagoras");
     document.getElementById('numero1').focus();
     document.querySelector('.container-resultado').style.display = 'none';
+    document.querySelector('.btn-limpar').style.display = 'none';
 }
 
 // 5. FUNÇÃO PARA TOGGLE DO MODO NOTURNO
