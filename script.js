@@ -3,6 +3,7 @@ let pitagorasSalva = localStorage.getItem("ultimaOperacaoPitagoras");
 if (pitagorasSalva) {
     document.getElementById("resultado").innerHTML = pitagorasSalva;
     document.querySelector('.container-resultado').style.display = 'block';
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 
 let modoSalvo = localStorage.getItem("modoEscuro");
